@@ -46,7 +46,7 @@ Use this reference when Remotion is the editable assembly or revision system. Th
 - Review the beginning, every scene change, captions, audio synchronization, identity, exact text, and ending.
 - Validate the final video and audio streams with FFmpeg or FFprobe.
 - Use the approved proof resolution. A 720p draft may be the sensible low-cost choice for a current social test, but it is not an evergreen final-output rule.
-- Save the editable Remotion project in `Assembly/` and the versioned MP4 in `Proofs/` or `Final/` within the owning assignment folder in Z1VC-Video-Creation-Files (Z-Operations shared drive).
+- Save through z-files-folders into the owning assignment in Z1VC-Video-Creation-Files (Z-Operations shared drive). The editable Remotion project is working material; review exports are review material; approved versions are approved material.
 - Render and inspect from local working storage when practical, then upload and verify the retained files in the assignment folder. Do not use a temporary local path as the final handoff location.
 - Attach the playable MP4 through the conversation channel. A path, provider URL, or render log alone is not delivery.
 

@@ -34,21 +34,25 @@ When an approved topic or offer still needs a focused hook, short spoken script,
 ## Deliver The Requested Media Type
 
 - If the user requests a video or video clip, completion requires a playable video file. An image, audio file, production plan, provider link, or promise to check later is not a substitute.
-- Save completed provider media into the owning assignment folder in Z1VC-Video-Creation-Files (Z-Operations shared drive) before reporting success. Return the actual playable file through the channel's supported media attachment route; treat a URL as backup access only.
+- Save completed provider media into the owning assignment in Z1VC-Video-Creation-Files (Z-Operations shared drive) through the z-files-folders skill before reporting success. Return the actual playable file through the channel's supported media attachment route; treat a URL as backup access only.
 - If the requested media cannot be produced, report the real job status and failure. Do not disguise a fallback asset as the requested deliverable.
 - For delayed jobs, keep the real job reference, use the runtime's supported background or status-check route, and check provider history before retrying. Do not abandon the job or submit a duplicate merely because generation is slow.
 
 ## Store Every Retained Asset In Z1VC-Video-Creation-Files
 
-- Use Z1VC-Video-Creation-Files in the Z-Operations shared drive as the permanent home for video and audio production files. The z-files-folders skill picks the exact folder and name.
-- Do not save the only retained copy in a personal My Drive, a provider account, a chat thread, or a temporary VPS folder.
-- Follow the existing tree: Z1VC-Video-Creation-Files > Z1VC-<Category>-Video-Creation > <Owner folder> > <Owner>-Assignments > <YYYY-MM-DD>-<Project-Name>. For example, Z1VC-Core-Ventures-Video-Creation > ZCLV-LightningIM > ZCLV-Assignments, or Z1VC-Core-Ventures-Video-Creation > ZCRT-Paradise-Fishing.
-- Use the working subfolders the job needs, such as `Brief-And-Script/`, `Audio/`, `Visuals/`, `Assembly/`, `Proofs/`, and `Final/`. Do not create empty folders.
-- Put B-roll in `Visuals/B-Roll/`, generated clips in `Visuals/Generated-Clips/`, presenter or avatar clips in `Visuals/Presenter-Clips/`, and images or brand assets in `Visuals/Images-And-Brand/`.
-- Put editable Remotion, CapCut, Premiere, or equivalent project material in `Assembly/`; review versions in `Proofs/`; and approved delivery files in `Final/`.
-- Put production records in the assignment's `Assignment Records` folder: instructions, prompts, settings, job references, costs, filenames, hashes, approval status, and links. Business records stay with the venture, client, or business function. Assignment management stays in Asana. Existing documents are linked or shortcut, not copied.
-- Local agent or VPS storage is temporary working space. Render and inspect locally when practical, then upload retained inputs, editable sources, proofs, and final files to the assignment folder and verify them there.
-- If the owner or assignment folder does not exist, create it when ordinary folder creation is authorized. Stop if the correct venture, permissions, or destination is unclear.
+- Production files live in Z1VC-Video-Creation-Files in the Z-Operations shared drive. The only retained copy belongs there, not in a personal My Drive, a provider account, a chat thread, or a temporary VPS folder.
+- The z-files-folders skill decides the destination, folder names, filenames, duplicate handling and verification. This skill only decides which files to save and when. Hand it four things for every save: the owner (venture, client or business function), the existing assignment folder if any, each file's purpose, and its production status.
+- Find the correct owner folder first. Owners can sit under a category group, for example Z1VC-Core-Ventures-Video-Creation > ZCRT-Resort-Tourism > ZCRT-Paradise-Fishing, or Z1VC-Core-Ventures-Video-Creation > ZCLV-LightningIM > ZCLV-Assignments. Use the existing assignment folder when one exists. Create one only for a new assignment, named by the ZedBiz Files & Folders Guide convention; never force a date pattern.
+- What to save and when:
+  - When a job completes: source takes, generated clips, B-roll, presenter clips, images and brand inputs (source or working material).
+  - When an edit changes: the editable assembly project, captions and its project assets (working material).
+  - When a draft is ready for review: the playable review export (review material).
+  - When approved: the approved master and delivery export (approved material).
+  - Always: production records, meaning instructions, prompts, settings, job references, costs, filenames, hashes, approval status and links (record material).
+- Inside an assignment the standard folders are Source-Files/, Working-Files/ (with Audio/, Visuals/, Assembly/ and Captions/ as needed), Review-Files/, Approved-Files/ and Assignment-Records/. Do not create empty folders.
+- Business records stay with the venture, client or business function. Assignment management stays in Asana. Existing documents are linked or shortcut, not copied.
+- Local agent or VPS storage is temporary working space. Render and inspect locally when practical, then save retained inputs, editable sources, review exports and final files through z-files-folders and verify them there.
+- Stop if the owner, permissions or destination are unclear.
 
 ## Close Out Local Working Files
 
