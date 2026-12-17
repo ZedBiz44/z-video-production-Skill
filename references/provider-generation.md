@@ -35,4 +35,4 @@ Use this guide when choosing or submitting paid video, preserving native dialogu
 
 - Recover and save the completed media before expiring provider links disappear. Review the actual file, including audio, before claiming success.
 - Retain the approved native soundtrack unless replacement was intended. If speech and ambience are inseparable, explain the limitation before claiming independent control of them.
-- Save retained inputs and outputs in the owning Video-Creation Shared Drive folder. Follow the main skill's attachment, critique and authorization rules.
+- Save retained inputs and outputs in the owning assignment folder in Z1VC-Video-Creation-Files (Z-Operations shared drive). Use the z-files-folders skill for the folder and name. Follow the main skill's attachment, critique and authorization rules.

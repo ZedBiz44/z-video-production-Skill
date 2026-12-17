@@ -34,24 +34,26 @@ When an approved topic or offer still needs a focused hook, short spoken script,
 ## Deliver The Requested Media Type
 
 - If the user requests a video or video clip, completion requires a playable video file. An image, audio file, production plan, provider link, or promise to check later is not a substitute.
-- Save completed provider media into the Shared Drive project folder before reporting success. Return the actual playable file through the channel's supported media attachment route; treat a URL as backup access only.
+- Save completed provider media into the owning assignment folder in Z1VC-Video-Creation-Files (Z-Operations shared drive) before reporting success. Return the actual playable file through the channel's supported media attachment route; treat a URL as backup access only.
 - If the requested media cannot be produced, report the real job status and failure. Do not disguise a fallback asset as the requested deliverable.
 - For delayed jobs, keep the real job reference, use the runtime's supported background or status-check route, and check provider history before retrying. Do not abandon the job or submit a duplicate merely because generation is slow.
 
-## Store Every Retained Asset In The Shared Production Drive
+## Store Every Retained Asset In Z1VC-Video-Creation-Files
 
-- Use the **Video-Creation** Google Shared Drive as the permanent storage location for all ZedBiz audio and video production: [open the Shared Drive](https://drive.google.com/drive/folders/0AAlVr-SRjSeQUk9PVA).
-- Treat Shared Drive ID `0AAlVr-SRjSeQUk9PVA` as the fixed root. Do not save the only retained copy in a personal My Drive, provider account, chat thread, or temporary VPS folder.
-- Store each job under `Ventures/<Venture>/Projects/<YYYY-MM-DD>-<Project-Name>/` with the folders needed from `Brief-And-Script/`, `Audio/`, `Visuals/`, `Assembly/`, `Proofs/`, `Final/`, and `Records/`.
+- Use Z1VC-Video-Creation-Files in the Z-Operations shared drive as the permanent home for video and audio production files. The z-files-folders skill picks the exact folder and name.
+- Do not save the only retained copy in a personal My Drive, a provider account, a chat thread, or a temporary VPS folder.
+- Follow the existing tree: Z1VC-Video-Creation-Files > Z1VC-<Category>-Video-Creation > <Owner folder> > <Owner>-Assignments > <YYYY-MM-DD>-<Project-Name>. For example, Z1VC-Core-Ventures-Video-Creation > ZCLV-LightningIM > ZCLV-Assignments, or Z1VC-Core-Ventures-Video-Creation > ZCRT-Paradise-Fishing.
+- Use the working subfolders the job needs, such as `Brief-And-Script/`, `Audio/`, `Visuals/`, `Assembly/`, `Proofs/`, and `Final/`. Do not create empty folders.
 - Put B-roll in `Visuals/B-Roll/`, generated clips in `Visuals/Generated-Clips/`, presenter or avatar clips in `Visuals/Presenter-Clips/`, and images or brand assets in `Visuals/Images-And-Brand/`.
 - Put editable Remotion, CapCut, Premiere, or equivalent project material in `Assembly/`; review versions in `Proofs/`; and approved delivery files in `Final/`.
-- Local agent or VPS storage is temporary working space. Render and inspect locally when practical, then upload retained inputs, editable sources, proofs, and final files to the Shared Drive and verify them there.
-- If the venture or project folder does not exist, create it under the fixed Shared Drive root when ordinary folder creation is authorized. Stop if the correct venture, permissions, or destination is unclear.
+- Put production records in the assignment's `Assignment Records` folder: instructions, prompts, settings, job references, costs, filenames, hashes, approval status, and links. Business records stay with the venture, client, or business function. Assignment management stays in Asana. Existing documents are linked or shortcut, not copied.
+- Local agent or VPS storage is temporary working space. Render and inspect locally when practical, then upload retained inputs, editable sources, proofs, and final files to the assignment folder and verify them there.
+- If the owner or assignment folder does not exist, create it when ordinary folder creation is authorized. Stop if the correct venture, permissions, or destination is unclear.
 
 ## Close Out Local Working Files
 
 - Use a dedicated scratch folder for each job and keep a list of the files you create for temporary use.
-- At closeout, open the retained deliverables and any editable sources, inputs and evidence needed for revision from the Shared Production Drive. Check that review, revision and handoff work has finished.
+- At closeout, open the retained deliverables and any editable sources, inputs and evidence needed for revision from the assignment folder in Z1VC-Video-Creation-Files. Check that review, revision and handoff work has finished.
 - Remove only this job’s verified disposable downloads, extracted frames and test renders from its scratch folder. Keep unique files, active review files and anything with an uncertain owner or retained copy. Leave shared folders, backups and application-managed storage alone.
 - Report what was cleared and what remains for follow-up. If a retained copy cannot be verified, keep the local file.
 

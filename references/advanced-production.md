@@ -90,10 +90,10 @@ Do not require every control and do not invent a universal manifest. Store proje
 
 ## Shared Storage And Handoff
 
-- Use the **Video-Creation** Google Shared Drive as the permanent production library: https://drive.google.com/drive/folders/0AAlVr-SRjSeQUk9PVA.
-- Store each project under `Ventures/<Venture>/Projects/<YYYY-MM-DD>-<Project-Name>/`.
-- Use `Brief-And-Script/`, `Audio/`, `Visuals/`, `Assembly/`, `Proofs/`, `Final/`, and `Records/` as needed. Do not create empty folders that the job will not use.
-- Contributors upload approved assets to the matching project folder. The assembly owner uses those Drive copies and preserves one approved version of every retained input.
-- Keep provider links and local VPS paths as recovery details only. They do not replace the Shared Drive copy.
-- Record the exact project-folder ID and link in the assignment handoff and completion record.
+- Use Z1VC-Video-Creation-Files in the Z-Operations shared drive as the permanent production library. Use the z-files-folders skill to pick the folder and name.
+- Store each assignment under `Z1VC-<Category>-Video-Creation/<Owner folder>/<Owner>-Assignments/<YYYY-MM-DD>-<Project-Name>/`.
+- Use `Brief-And-Script/`, `Audio/`, `Visuals/`, `Assembly/`, `Proofs/`, `Final/`, and `Assignment Records/` as needed. Do not create empty folders that the job will not use.
+- Contributors upload approved assets to the matching assignment folder. The assembly owner uses those Drive copies and preserves one approved version of every retained input.
+- Keep provider links and local VPS paths as recovery details only. They do not replace the Drive copy.
+- Record the exact assignment-folder ID and link in the assignment handoff and completion record. Assignment management stays in Asana.
 
